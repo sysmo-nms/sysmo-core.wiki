@@ -1,7 +1,7 @@
 Sysmo Wiki
 ==========
 
-This a community wiki dedicated to [Sysmo], an open source monitoring and management solution.
+This a community wiki dedicated to [Sysmo], an open source monitoring and network management solution.
 
 Sysmo Core ressources
 ----------------------------
