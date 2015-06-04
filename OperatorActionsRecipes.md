@@ -1,6 +1,6 @@
 Sysmo Operator Actions concept
 ==============================
 
-*[[TODO what are Operator Actions|OperatorActionsExplained]]
+* [[TODO what are Operator Actions|OperatorActionsExplained]]
 
-*[[TODO Operator Actions Examples|OperatorActionsExemples]]
+* [[TODO Operator Actions Examples|OperatorActionsExemples]]
