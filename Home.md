@@ -7,7 +7,18 @@ This is the main community wiki concerning [Sysmo], an open source monitoring an
 
 **Repices**
 
-* [[Installing Sysmo|InstallingSysmo]]
+*Install and configure*
+* [[TODO Installing Sysmo Core|InstallingSysmo]]
+* [[TODO Configure Sysmo with a couple of workers|SysmoWorkersWalkthroug]]
+
+*Using*
+* [[TODO Sysmo API expained|SysmoCoreAPI]]
+* [[TODO Sysmo API usage repices|SysmoCoreAPIExamples]]
+
+*Develop*
+* [[TODO Writing a simple NCheck module in Ruby|NChecksRuby]]
+* [[TODO Writing a NCheck module in Java|NChecksJava]]
+
 
 [Sysmo]: http://www.sysmo.io
 [Sysmo Downloads]: http://www.sysmo.io/Downloads/
