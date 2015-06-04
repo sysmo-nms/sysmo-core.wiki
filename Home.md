@@ -1,7 +1,7 @@
 Sysmo Core Wiki
 ===============
 
-This is the main community wiki concerning [Sysmo], an open source monitoring and management solution.
+This is the main community wiki dedicated to [Sysmo], an open source monitoring and management solution.
 
 **[Sysmo Downloads]**
 
@@ -12,7 +12,7 @@ This is the main community wiki concerning [Sysmo], an open source monitoring an
 * [[TODO Configure Sysmo with a couple of workers|SysmoWorkersWalkthroug]]
 
 *Using*
-* [[TODO Sysmo API expained|SysmoCoreAPI]]
+* [[TODO Sysmo API explained|SysmoCoreAPI]]
 * [[TODO Sysmo API usage repices|SysmoCoreAPIExamples]]
 
 *Develop*
