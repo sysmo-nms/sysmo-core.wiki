@@ -3,11 +3,16 @@ Sysmo Core Wiki
 
 This a community wiki dedicated to [Sysmo], an open source monitoring and management solution.
 
-**[Sysmo Downloads]**
+**[[Install and configure|InstallAndConfigure]]**
+This page gather a collection of articles and tutorials on Sysmo installation and configuration, from the simplest set-up to the more scalable master/worker architecture.
 
-**Repices**
+**[[Using the Sysmo API and the Web UI|SysmoAPIAndWebUI]]**
+A collection of articles and recipes to get started with Sysmo, from user interface to automation scripting.
 
-*Install and configure*
+**[[Developping custom Checks|DeveloppingChecks]]**
+Lear how NChecks API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java programming language.
+
+
 * [[TODO Installing Sysmo Core|InstallingSysmo]]
 * [[TODO Configure Sysmo with a couple of workers|SysmoWorkersWalkthroug]]
 
