@@ -11,7 +11,7 @@ This a community wiki dedicated to [Sysmo], an open source monitoring and manage
 
 Sysmo Operator UI ressources
 ----------------------------
-**Note** The [Sysmo Operator UI] is a toolkit based user interface that we sell. It is not included in the Sysmo Core sources. It is our main resource to continue developing Sysmo. So please [try it] and consider purchasing it!
+**Note** The [Sysmo Operator UI] is a toolkit based user interface that we sell. It is not included in the Sysmo Core sources. It is our main resource to continue developing Sysmo. So please [try it](http://www.sysmo.io/Downloads) and consider purchasing it!
 
 **[[Operator Actions recipes]]**
 You will find an explanation of the Operator Action concept, and some recipes to get you started. 
