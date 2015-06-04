@@ -10,4 +10,4 @@ This is the main community wiki concerning [Sysmo], an open source monitoring an
 * [[Installing Sysmo|InstallingSysmo]]
 
 [Sysmo]: http://www.sysmo.io
-[Sysmo Downloads]: http://www;sysmo.io/Downloads/
+[Sysmo Downloads]: http://www.sysmo.io/Downloads/
