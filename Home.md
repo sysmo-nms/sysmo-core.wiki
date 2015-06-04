@@ -3,6 +3,8 @@ Sysmo Wiki
 
 This a community wiki dedicated to [Sysmo], an open source monitoring and management solution.
 
+Sysmo Core ressources
+----------------------------
 **[[Install and configure|InstallAndConfigure]]**: this page gather a collection of articles and tutorials on Sysmo installation and configuration, from the simplest set-up to the more scalable master/worker architecture.
 
 **[[Using the Sysmo API and the Web UI|SysmoAPIAndWebUI]]**: a collection of articles and recipes to get started with Sysmo, from user interface to automation scripting.
