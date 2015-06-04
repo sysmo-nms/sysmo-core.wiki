@@ -7,7 +7,7 @@ This a community wiki dedicated to [Sysmo], an open source monitoring and manage
 
 **[[Using the Sysmo API and the Web UI|SysmoAPIAndWebUI]]**: a collection of articles and recipes to get started with Sysmo, from user interface to automation scripting.
 
-**[[Developping custom Checks|DeveloppingChecks]]**: lear how NChecks API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java programming language.
+**[[Developping custom Checks|DeveloppingChecks]]**: lear how NChecks API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
 
 Sysmo Operator UI ressources
 ----------------------------
