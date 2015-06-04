@@ -7,9 +7,9 @@ Sysmo Core ressources
 ----------------------------
 **[[Install and configure|InstallAndConfigure]]**: this page gather a collection of articles and tutorials on Sysmo installation and configuration, from the simplest set-up to the more scalable master/worker architecture.
 
-**[[Using the Sysmo API and the Web UI|SysmoAPIAndWebUI]]**: a collection of articles and recipes to get started with Sysmo, from user interface to automation scripting.
+**[[Using the Sysmo API|SysmoAPI]]**: a collection of articles and recipes to get started with Sysmo, from user interface to automation scripting.
 
-**[[Developping custom Checks|DeveloppingChecks]]**: lear how NChecks API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
+**[[Developping custom Checks|DeveloppingChecks]]**: learn how NChecks API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
 
 Sysmo Operator UI ressources
 ----------------------------
