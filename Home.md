@@ -18,4 +18,4 @@ Sysmo Operator UI ressources
 **[[Operator Actions recipes|OperatorActionsRecipes]]**
 You will find an explanation of the Operator Action concept, and some recipes to get you started. 
 [Sysmo]: http://www.sysmo.io
-[Sysmo Operator UI]: http//www.sysmo.io/Products/
+[Sysmo Operator UI]: http://www.sysmo.io/Products/
