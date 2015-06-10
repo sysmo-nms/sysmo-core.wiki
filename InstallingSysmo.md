@@ -27,13 +27,14 @@ Usage: sysmo {start|start_boot <file>|foreground|stop|restart|reboot|ping|consol
 $ ./sysmo/bin/sysmo console
 ```
 
+
 ### Deploying
-Here are the run time dependencies:
+There is no "install" target, so move the entire directory to your install location ("/opt" or "/srv" for example). Here are the runtime dependencies:
 * Java RE 8
 * Apache 2.x
 
 #### Configuring Apache ####
-Apache configuration template is located in [./files/http_configs](https://github.com/ssbx/sysmo-core/tree/master/files/http_configs) from the root source directory.
+Apache configuration template is located in [./files/http_configs](https://github.com/ssbx/sysmo-core/tree/master/files/http_configs).
 
 #### Startup Scripts ####
 There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/ssbx/sysmo-core/tree/master/files/init_scripts).
