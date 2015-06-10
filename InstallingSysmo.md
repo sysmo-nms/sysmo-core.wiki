@@ -36,4 +36,4 @@ Here are the run time dependencies:
 Apache configuration template is located in [./files/http_configs](https://github.com/ssbx/sysmo-core/tree/master/files/http_configs) from the root source directory.
 
 #### Startup Scripts ####
-There are some template scripts for CentOS and Debian system under ./files/init_scripts.
+There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/ssbx/sysmo-core/tree/master/files/init_scripts).
