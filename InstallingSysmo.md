@@ -1,9 +1,6 @@
 Installing Sysmo-core server
 ============================
 
-Installation from sources
--------------------------
-The following procedure should work on Windows OS to.
 ### Dependecies
 To build from sources, you will need the following dependencies:
 * Java JDK version 8
