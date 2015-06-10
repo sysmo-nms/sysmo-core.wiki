@@ -31,8 +31,8 @@ There is no "install" target, so move the entire directory to your install locat
 ##### Set UID #####
 The [Portable Ping](https://github.com/ssbx/pping) executable must have root privileges if Sysmo-core is executed from a non root user.
 ```sh
-# chown root:root ./sysmo/utils/pping
-# chmod 4755 ./sysmo/utils/pping
+$ sudo chown root:root ./sysmo/utils/pping
+$ sudo chmod 4755 ./sysmo/utils/pping
 ```
 
 ##### Web server configuration #####
