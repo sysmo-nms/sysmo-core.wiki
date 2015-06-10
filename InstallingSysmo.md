@@ -20,7 +20,7 @@ $ git clone https://github.com/ssbx/sysmo-core.git
 $ cd sysmo-core
 $ rake rel
 ```
-... and this is it! A new fresh release is created in the ./sysmo directory. You can use the executable to test it from here:
+...a new fresh release is created in the ./sysmo directory. You can use the executable to test it from here:
 ```sh
 $ ./sysmo/bin/sysmo usage
 Usage: sysmo {start|start_boot <file>|foreground|stop|restart|reboot|ping|console|getpid|console_clean|console_boot <file>|attach|eval|remote_console|upgrade}
