@@ -1,7 +1,7 @@
 Installing Sysmo-core server
 ============================
 
-### Dependecies
+### Dependencies
 To build from sources, you will need the following dependencies:
 * Java JDK version 8
 * A complete Erlang installation
