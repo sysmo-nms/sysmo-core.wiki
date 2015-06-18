@@ -14,7 +14,7 @@ Sysmo is actually developed with Oracle-JDK-8, Erlang 17.6 and Go 1.4.2. Other s
 ### Building
 When the required dependencies are installed, the build procedure is prety straightforward...
 ```sh
-$ git clone https://github.com/ssbx/sysmo-core.git
+$ git clone https://github.com/sysmo-nms/sysmo-core.git
 $ cd sysmo-core
 $ rake rel
 ```
@@ -37,7 +37,7 @@ $ sudo chmod 4755 ./sysmo/utils/pping
 ```
 
 ##### Web server configuration #####
-Configuration templates for Apache2 and Yaws are located in [./files/http_configs](https://github.com/ssbx/sysmo-core/tree/master/files/http_configs).
+Configuration templates for Apache2 and Yaws are located in [./files/http_configs](https://github.com/sysmo-nms/sysmo-core/tree/master/files/http_configs).
 
 ##### Startup Scripts #####
-There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/ssbx/sysmo-core/tree/master/files/init_scripts).
+There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/sysmo-nms/sysmo-core/tree/master/files/init_scripts).
