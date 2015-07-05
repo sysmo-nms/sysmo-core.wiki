@@ -20,11 +20,5 @@ Sysmo Core ressources
 4. Push to the branch (`git push origin my-new-feature`)
 5. Create new Pull Request
 
-Sysmo Operator UI ressources
-----------------------------
-**Note** The [Sysmo Operator UI] is a toolkit based user interface that we sell. It is not included in the Sysmo Core sources. It is our main resource to continue developing Sysmo. So please [try it](http://www.sysmo.io/Downloads) and consider purchasing it!
-
-**[[Operator Actions recipes|OperatorActionsRecipes]]**
-You will find an explanation of the Operator Action concept, and some recipes to get you started. 
 [Sysmo]: http://www.sysmo.io
 [Sysmo Operator UI]: http://www.sysmo.io/Products/
