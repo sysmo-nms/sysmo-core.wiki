@@ -9,7 +9,7 @@ To build from sources, you will need the following dependencies:
 * A Go compiler
 * Ruby Rake
 
-Sysmo is actually developed with Openjdk-7, Erlang 17.6 and Go 1.4.2. Other setup should work but are not tested.
+Sysmo is actually developed with Openjdk-7, Erlang-17.6 and Go-1.4.2. Other setup should work but are not tested.
 
 ### Building
 Install dependencies (example on Debian):
