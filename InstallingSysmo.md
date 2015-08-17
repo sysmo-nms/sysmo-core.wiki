@@ -4,21 +4,26 @@ Note: A web UI is planned in the next release. The only UI available now, is our
 
 ### Dependencies
 To build from sources, you will need the following dependencies:
-* Java JDK version 8
+* Java JDK version 7 minimum
 * A complete Erlang installation
 * A Go compiler
 * Ruby Rake
 
-Sysmo is actually developed with Oracle-JDK-8, Erlang 17.6 and Go 1.4.2. Other setup should work but are not tested.
+Sysmo is actually developed with Openjdk-7, Erlang 17.6 and Go 1.4.2. Other setup should work but are not tested.
 
 ### Building
-When the required dependencies are installed, the build procedure is prety straightforward...
+Install dependencies (example on Debian):
+```sh
+$ sudo apt-get install git openjdk-7-jdk erlang golang ruby
+```
+ 
+When the required dependencies are installed, the build procedure is pretty straightforward.
 ```sh
 $ git clone https://github.com/sysmo-nms/sysmo-core.git
 $ cd sysmo-core
 $ rake rel
 ```
-...a new fresh release is created in the ./sysmo directory. You can use the executable to test it from here:
+A new fresh release is created in the ./sysmo directory. You can use the executable to test it from here:
 ```sh
 $ ./sysmo/bin/sysmo usage
 Usage: sysmo {start|start_boot <file>|foreground|stop|restart|reboot|ping|console|getpid|console_clean|console_boot <file>|attach|eval|remote_console|upgrade}
