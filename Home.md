@@ -9,7 +9,7 @@ Sysmo Core ressources
 
 **[[Using the Sysmo API|SysmoAPI]]**: a collection of articles and recipes to get started with Sysmo, from user interface to automation scripting.
 
-**[[Developping custom Checks|DeveloppingChecks]]**: learn what NChecks API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
+**[[Developping custom Checks|DeveloppingChecks]]**: learn what [NChecks] API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
 
 
 ## Contributing
@@ -22,3 +22,4 @@ Sysmo Core ressources
 
 [Sysmo]: http://www.sysmo.io
 [Sysmo Operator UI]: http://www.sysmo.io/Products/
+[NChecks]: https://github.com/sysmo-nms/nchecks
