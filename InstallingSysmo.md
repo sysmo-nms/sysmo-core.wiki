@@ -32,7 +32,10 @@ $ ./sysmo/bin/sysmo console
 
 
 ### Deploying
-There is no "install" target, so move the entire directory to your install location ("/opt" or "/srv" for example). Once built, the only runtime dependencies are Java RE 8 and a web server.
+There is no "install" target, so move the entire directory to your install location ("/opt" or "/srv" for example).
+
+#### Runtime dependencies
+Once built, the only runtime dependency is a Java-JRE 7 minimum and a web server.
 
 ##### Set UID #####
 The [Portable Ping](https://github.com/ssbx/pping) executable must have root privileges if Sysmo-core is executed from a non root user.
