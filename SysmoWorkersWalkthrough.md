@@ -1,0 +1,1 @@
+long node name and cookie see "sysmo/releases/1.x/vm.args"
