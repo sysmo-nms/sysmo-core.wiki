@@ -44,8 +44,5 @@ $ sudo chown root:root ./sysmo/utils/pping
 $ sudo chmod 4755 ./sysmo/utils/pping
 ```
 
-##### Web server configuration #####
-Configuration templates for Apache2 and Yaws are located in [./files/http_configs](https://github.com/sysmo-nms/sysmo-core/tree/master/files/http_configs).
-
 ##### Startup Scripts #####
 There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/sysmo-nms/sysmo-core/tree/master/files/init_scripts).
