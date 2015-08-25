@@ -13,6 +13,7 @@ Sysmo Core ressources
 
 
 ## Contributing
+See [[the list of future features|TodoList]].
 
 1. Fork it
 2. Create your feature branch (`git checkout -b my-new-feature`)
