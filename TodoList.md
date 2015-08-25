@@ -3,3 +3,4 @@
 * Editable element properties
 * Web interface
 * Reports from SQL Event table
+* apphooks
