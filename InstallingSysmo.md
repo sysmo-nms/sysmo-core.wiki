@@ -49,4 +49,6 @@ There is no "install" target, so move the entire directory to your install locat
 ```sh
 $ sudo mv ./sysmo/ /srv/
 ```
+
+##### Init scripts #####
 There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/sysmo-nms/sysmo-core/tree/master/files/init_scripts).
