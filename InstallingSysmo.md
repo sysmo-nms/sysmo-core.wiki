@@ -37,7 +37,7 @@ Type "q()." to quit the console.
 Once built, the only runtime dependency is a Java-JRE >= 7.
 
 ##### Set UID #####
-The [Portable Ping](https://github.com/ssbx/pping) executable must have root privileges if Sysmo-core is executed from a non root user.
+The portable ping executable must have root privileges if Sysmo-core is executed from a non root user.
 
 ```sh
 $ sudo chown root:root ./sysmo/utils/pping
