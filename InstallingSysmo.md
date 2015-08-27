@@ -17,11 +17,12 @@ Install dependencies (example on Debian):
 $ sudo apt-get install git openjdk-7-jdk erlang golang ruby
 ```
  
-When the required dependencies are installed, the build procedure is pretty straightforward.
+When the required dependencies are installed run the following commands:
 ```sh
 $ git clone https://github.com/sysmo-nms/sysmo-core.git
 $ cd sysmo-core
 $ rake rel
+...
 ```
 A new fresh release is created in the ./sysmo directory. You can use the executable to test it from here:
 ```sh
@@ -29,10 +30,13 @@ $ ./sysmo/bin/sysmo usage
 Usage: sysmo {start|start_boot <file>|foreground|stop|restart|reboot|ping|console|getpid|console_clean|console_boot <file>|attach|eval|remote_console|upgrade}
 $ ./sysmo/bin/sysmo console
 ```
-
+Type "q()." to quit the console.
 
 ### Deploying
 There is no "install" target, so move the entire directory to your install location ("/opt" or "/srv" for example).
+```sh
+$ sudo mv ./sysmo/ /srv/
+```
 
 #### Runtime dependencies
 Once built, the only runtime dependency is a Java-JRE >= 7.
