@@ -1,4 +1,4 @@
-* Jruby API
+* Jruby command line API
 * Mail alerts
 * Editable element properties
 * Web interface
