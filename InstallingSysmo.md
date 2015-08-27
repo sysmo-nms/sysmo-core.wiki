@@ -33,20 +33,20 @@ $ ./sysmo/bin/sysmo console
 Type "q()." to quit the console.
 
 ### Deploying
-There is no "install" target, so move the entire directory to your install location ("/opt" or "/srv" for example).
-```sh
-$ sudo mv ./sysmo/ /srv/
-```
-
-#### Runtime dependencies
+##### Runtime dependencies
 Once built, the only runtime dependency is a Java-JRE >= 7.
 
 ##### Set UID #####
 The [Portable Ping](https://github.com/ssbx/pping) executable must have root privileges if Sysmo-core is executed from a non root user.
+
 ```sh
 $ sudo chown root:root ./sysmo/utils/pping
 $ sudo chmod 4755 ./sysmo/utils/pping
 ```
 
-##### Startup Scripts #####
+##### Install #####
+There is no "install" target, so move the entire directory to your install location ("/opt" or "/srv" for example).
+```sh
+$ sudo mv ./sysmo/ /srv/
+```
 There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/sysmo-nms/sysmo-core/tree/master/files/init_scripts).
