@@ -9,7 +9,7 @@ The Sysmo-core then balance the load between all known workers and his own NChec
 ## Building Worker
 Sysmo-Worker code is included in Sysmo-core source tree. If you have already build Sysmo-core, you just have to run:
 ```sh
-$ rake release-worker
+$ rake release_worker
 ```
 and jump to the deploy section.
 
