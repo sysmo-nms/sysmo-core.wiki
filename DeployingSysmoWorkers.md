@@ -60,8 +60,10 @@ At least, a worker must know where the main sysmo-core server is located. At bes
 
 Edit /srv/sysmo-worker/sysmo-jworker.properties and modify the "master_node" property. Example if your sysmo-core server IP address is 192.168.0.1:
 ```
+...
 master_node=sysmo-erlang@192.168.0.1
 master_cookie=sysmo-cookie
+...
 ```
 Note that the cookie must match the cookie of the sysmo-core (see [[SysmoSecurityConsiderations]]).
 
