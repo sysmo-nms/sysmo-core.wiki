@@ -33,7 +33,10 @@ $ rake release_worker
 ...
 ```
 
-Your worker is now built and archived as ./sysmo-worker.tar.gz
+Your worker is now built at ./sysmo-worker. You can now create an archive to deploy on other machines:
+```sh
+$ tar czvf sysmo-worker.tar.gz sysmo-worker
+```
 
 ### Deploying
 By default, workers expect to be in the /srv directory, so we are going to follow this convention for simplicity. You can change this behaviour by reading the Configuration section.
@@ -41,6 +44,11 @@ By default, workers expect to be in the /srv directory, so we are going to follo
 Once your sysmo-worker.tar.gz is located on the target machine, run the following:
 ```sh
 $ sudo tar xzvf sysmo-worker.tar.gz -C /srv
+```
+Setuid for pping
+```sh
+$ sudo chown root:root /srv/sysmo-worker/utils/pping
+$ sudo chmod 4755 /srv/sysmo-worker/utils/pping
 ```
 
 ### Configuration
