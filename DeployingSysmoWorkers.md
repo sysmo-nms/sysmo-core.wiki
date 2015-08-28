@@ -14,7 +14,7 @@ $ rake release_worker
 and jump to the deploy section.
 
 ### Dependencies
-To workers from sources, you will:
+To build workers from sources, you will:
 * Java JDK version 7 minimum
 * A Go compiler
 * Ruby Rake
