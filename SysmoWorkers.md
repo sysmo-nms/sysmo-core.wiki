@@ -1,4 +1,4 @@
-Sysmo workers
+Sysmo Workers
 =============
 "Sysmo workers" are a server type applications running on another machine than the main Sysmo-core server to offer resources to execute NChecks actions.
 
