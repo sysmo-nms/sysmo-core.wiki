@@ -33,6 +33,9 @@ $ ./sysmo/bin/sysmo console
 Type "q()." to quit the console.
 
 ### Deploying
+
+Read and understand the [[SysmoSecurityConsideration]] for correctly configuring sysmo.
+
 ##### Runtime dependencies
 Once built, the only runtime dependency is a Java-JRE >= 7.
 
@@ -54,4 +57,4 @@ $ sudo mv ./sysmo/ /srv/
 There are some template scripts for CentOS and Debian system under [./files/init_scripts](https://github.com/sysmo-nms/sysmo-core/tree/master/files/init_scripts).
 
 ### What's next
-If you plan to have a huge number of elements to monitor, you can see the documentation for installing aditionnal workers at [[SysmoWorkersWalkthrough]].
+If you plan to have a huge number of elements to monitor, you can see the documentation for installing aditionnal workers at [[SysmoWorkers]].
