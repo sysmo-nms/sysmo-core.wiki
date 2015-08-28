@@ -6,8 +6,8 @@ This a community wiki dedicated to [Sysmo], an open source monitoring and networ
 Sysmo Core ressources
 ---------------------
 **Install and configure**
-. blabla
-. blld
+* blabla
+* blld
 
 
 **[[Using the Sysmo API|SysmoAPI]]**: a collection of articles and recipes to get started with Sysmo, from user interface to automation scripting.
