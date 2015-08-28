@@ -29,8 +29,19 @@ Run the following commands:
 ```sh
 $ git clone https://github.com/sysmo-nms/sysmo-core.git
 $ cd sysmo-core
-$ rake release-worker
+$ rake release_worker
 ...
+```
 
-Your worker config is now built and located in ./sysmo-worker.
+Your worker is now built and archived as ./sysmo-worker.tar.gz
+
+### Deploying
+By default, workers expect to be in the /srv directory, so we are going to follow this convention for simplicity. You can change this behaviour by reading the Configuration section.
+
+Once your sysmo-worker.tar.gz is located on the target machine, run the following:
+```sh
+$ sudo tar xzvf sysmo-worker.tar.gz -C /srv
+```
+
+### Configuration
 long node name and cookie see "sysmo/releases/1.x/vm.args"
