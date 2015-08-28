@@ -21,7 +21,7 @@ When the required dependencies are installed run the following commands:
 ```sh
 $ git clone https://github.com/sysmo-nms/sysmo-core.git
 $ cd sysmo-core
-$ rake rel
+$ rake release
 ...
 ```
 A new fresh release is created in the ./sysmo directory. You can use the executable to test it from here:
