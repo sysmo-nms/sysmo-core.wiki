@@ -53,14 +53,17 @@ $ sudo chmod 4755 /srv/sysmo-worker/utils/pping
 
 ### Configuration
 
-A worker must know where the master is located. Edit /srv/sysmo-worker/sysmo-jworker.properties and modify the "master_node" property. This property file contain all parameters needed if you change the deploy directory.
+A worker must know where the master is located. Edit /srv/sysmo-worker/sysmo-jworker.properties and modify the "master_node" property. Example if your sysmo-core server IP address is 192.168.0.1:
+```
+master_node=sysmo-erlang@192.168.0.1
+master_cookie=sysmo-cookie
+```
+Note that the cookie must match the cookie of the server modifiable on sysmo-core server at %INSTALL_LOCATION%/release/%RELEASE_VERSION%/vm.args.
+
+See [[SysmoSecurityConsiderations]].
 
 ### Launch
 To start a worker:
 ```sh
 $ /srv/sysmo-worker/bin/sysmo-jworker /srv/sysmo-worker/sysmo-jworker.properties
 ```
-
-
-### Advanced configuration
-long node name and cookie see "sysmo/releases/1.x/vm.args"
