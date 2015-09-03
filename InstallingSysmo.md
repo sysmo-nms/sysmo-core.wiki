@@ -1,6 +1,6 @@
 Installing Sysmo-core server
 ============================
-Note: A web UI is planned in the next release. The only UI available now, is our Operator product. You can [download](http://www.sysmo.io/Downloads) it and use it freely with this beta version, but be warned that in the future, you will require a valid license to use it.
+To interact with the server, you will also need to download or build the [Sysmo-operator UI](https://github.com/sysmo-nms/sysmo-operator).
 
 ### Dependencies
 To build from sources, you will need the following dependencies:
