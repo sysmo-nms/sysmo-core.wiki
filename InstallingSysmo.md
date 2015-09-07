@@ -37,7 +37,7 @@ Type "q()." to quit the console.
 Read and understand the [[SysmoSecurityConsiderations]] for correctly configuring sysmo.
 
 ##### Runtime dependencies
-Once built, the only runtime dependency is a Java-JRE >= 7.
+Once built, the only runtime dependency is a Java-JRE 7+.
 
 ##### Set UID #####
 The portable ping executable must have root privileges if Sysmo-core is executed from a non root user.
