@@ -14,8 +14,7 @@ Sysmo is actually developed with Openjdk-7, Erlang-17.6 and Go-1.4.2. Other setu
 ### Building
 Install dependencies (tested on Ubuntu 14.04.3 LTS):
 ```sh
-$ sudo apt-get install git openjdk-7-jdk erlang golang ruby rake
-$ sudo gem install builder
+$ sudo apt-get install git openjdk-7-jdk erlang golang ruby ruby-builder
 ```
  
 When the required dependencies are installed run the following commands:
