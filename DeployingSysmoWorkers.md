@@ -4,7 +4,7 @@ Deploying Sysmo Workers
 
 Workers regularly try to connect to the main server, and if they succeed declare themself has a possible resource to execute NChecks modules.
 
-The Sysmo-core then balance the load between all known workers and his own NChecks resource.
+The Sysmo-core server balance the load between all known workers and his own NChecks resource.
 
 ## Building Worker
 Sysmo-Worker code is included in Sysmo-core source tree. If you have already build Sysmo-core, you just have to run:
