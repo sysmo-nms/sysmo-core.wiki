@@ -7,7 +7,7 @@ Sysmo Core ressources
 ---------------------
 **Install and configure**
 * [[Build and installing Sysmo core|InstallingSysmo]]
-* [[Build and deploy Sysmo workersDeployingSysmoWorkers]]
+* [[Build and deploy Sysmo workers|DeployingSysmoWorkers]]
 * [[SysmoSecurityConsiderations]]
 
 
