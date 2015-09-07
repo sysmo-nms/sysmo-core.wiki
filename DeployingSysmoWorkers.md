@@ -20,9 +20,9 @@ To build workers from sources, you will:
 * Ruby Rake
 
 ### Building
-Install dependencies (example on Debian):
+Install dependencies (tested on Ubuntu 14.04.3 LTS):
 ```sh
-$ sudo apt-get install git openjdk-7-jdk golang ruby
+$ sudo apt-get install git openjdk-7-jdk golang ruby ruby-builder
 ```
  
 Run the following commands:
