@@ -40,7 +40,7 @@ $ tar czvf sysmo-worker.tar.gz sysmo-worker
 
 ### Deploying
 
-Java JRE =< 7 must be present on the target machine.
+Java JRE >= 7 must be present on the target machine.
 
 By default, workers expect to be in the /srv directory, so we are going to follow this convention for simplicity. You can change this behaviour by editing the %INSTALL_LOCATION/sysmo-jworker.properties file.
 
