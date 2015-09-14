@@ -43,7 +43,7 @@ Once built, the only runtime dependency is a Java-JRE >= 7.
 The portable ping executable must have root privileges if Sysmo-core is executed from a non root user.
 
 ```sh
-$ sudo chown root:root ./sysmo/utils/pping
+$ sudo chown root ./sysmo/utils/pping
 $ sudo chmod 4755 ./sysmo/utils/pping
 ```
 
