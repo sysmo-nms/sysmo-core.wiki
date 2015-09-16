@@ -16,14 +16,10 @@ and jump to the deploy section.
 ### Dependencies
 To build workers from sources, you will:
 * Java JDK version 7 minimum
-* A Go compiler
+* A Go compiler >= 1.4
 * Ruby Rake
 
 ### Building
-Install dependencies (tested on Ubuntu 14.04.3 LTS):
-```sh
-$ sudo apt-get install git openjdk-7-jdk golang ruby ruby-builder
-```
  
 Run the following commands:
 ```sh
