@@ -6,16 +6,12 @@ To interact with the server, you will also need to download or build the [Sysmo-
 To build from sources, you will need the following dependencies:
 * Java JDK version 7 minimum
 * A complete Erlang installation
-* A Go compiler
+* A Go compiler >= 1.4
 * Ruby Rake
 
 Sysmo is actually developed with Openjdk-7, Erlang-17.6 and Go-1.4.2. Other setup should work but are not tested.
 
 ### Building
-Install dependencies (tested on Ubuntu 14.04.3 LTS):
-```sh
-$ sudo apt-get install git openjdk-7-jdk erlang golang ruby ruby-builder
-```
  
 When the required dependencies are installed run the following commands:
 ```sh
