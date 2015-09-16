@@ -46,7 +46,7 @@ $ sudo tar xzvf sysmo-worker.tar.gz -C /srv
 ```
 Setuid for pping
 ```sh
-$ sudo chown root:root /srv/sysmo-worker/utils/pping
+$ sudo chown root /srv/sysmo-worker/utils/pping
 $ sudo chmod 4755 /srv/sysmo-worker/utils/pping
 ```
 
