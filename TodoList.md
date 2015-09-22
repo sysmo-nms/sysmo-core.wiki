@@ -1,4 +1,3 @@
-* Jruby command line API
 * Mail alerts
 * Editable element properties
 * Reports from SQL Event table
