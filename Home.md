@@ -8,7 +8,7 @@ Sysmo Core ressources
 **Install and configure**
 * [[Build and install Sysmo core|InstallingSysmo]]
 * [[Build and deploy Sysmo workers|DeployingSysmoWorkers]]
-* [[SysmoSecurityConsiderations]Sysmo security considerations]
+* [[SysmoSecurityConsiderations|Sysmo security considerations]
 
 **[[Developping custom Checks|DeveloppingChecks]]**: learn what [NChecks] API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
 
