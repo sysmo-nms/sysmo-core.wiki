@@ -1,6 +1,6 @@
 Deploying Sysmo Workers
 =======================
-"Sysmo workers" are services running on other machines than the main Sysmo-core server to offer resources to execute NChecks actions.
+"Sysmo workers" are services running on other machines than the main Sysmo-core server to offer resources to execute NChecks modules.
 
 Workers regularly try to connect to the main server, and if they succeed declare themself has a possible resource to execute NChecks modules.
 
