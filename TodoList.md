@@ -1,4 +1,3 @@
-* Mail alerts
 * Editable element properties
 * Reports from SQL Event table
 * apphooks
