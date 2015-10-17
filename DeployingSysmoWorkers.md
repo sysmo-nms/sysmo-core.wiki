@@ -38,7 +38,7 @@ $ tar czvf sysmo-worker.tar.gz sysmo-worker
 
 Java JRE >= 7 must be present on the target machine.
 
-By default, workers expect to be in the /srv directory. We are going to follow this convention for simplicity. You can change this behaviour by editing the %INSTALL_LOCATION%/sysmo-jworker.properties file.
+By default, workers expect to be in the /srv directory. We are going to follow this convention for simplicity. You can change this behaviour by editing the %INSTALL_LOCATION%/sysmo-worker.properties file.
 
 Once your sysmo-worker.tar.gz is located on the target machine, run the following:
 ```sh
@@ -54,7 +54,7 @@ $ sudo chmod 4755 /srv/sysmo-worker/utils/pping
 
 At least, a worker must know where the main sysmo-core server is located. At best, take a look at the [[SysmoSecurityConsiderations]] section.
 
-Edit /srv/sysmo-worker/sysmo-jworker.properties and modify the "master_node" property. Example if your sysmo-core server IP address is 192.168.0.1:
+Edit /srv/sysmo-worker/sysmo-worker.properties and modify the "master_node" property. Example if your sysmo-core server IP address is 192.168.0.1:
 ```
 ...
 master_node=sysmo-erlang@192.168.0.1
@@ -66,5 +66,5 @@ Note that the cookie must match the cookie of the sysmo-core (see [[SysmoSecurit
 ### Launch
 To start a worker:
 ```sh
-$ /srv/sysmo-worker/bin/sysmo-jworker /srv/sysmo-worker/sysmo-jworker.properties
+$ /srv/sysmo-worker/bin/sysmo-worker /srv/sysmo-worker/sysmo-worker.properties
 ```
