@@ -63,8 +63,8 @@ state_server=192.168.0.1
 state_server_port=9760
 ...
 ```
-> * the cookie string must match the cookie of the sysmo-core *see $INSTALL_DIR/etc/sysmo.cookie*.
-> * the *state_server_port* must match the one defined in *$INSTALL_DIR/etc/sysmo.properties*.
+* the cookie string must match the cookie of the sysmo-core *see $INSTALL_DIR/etc/sysmo.cookie*.
+* the *state_server_port* must match the one defined in *$INSTALL_DIR/etc/sysmo.properties*.
 
 ### Launch
 To start a worker:
