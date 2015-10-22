@@ -30,8 +30,6 @@ Type "q()." to quit the console.
 
 ### Deploying
 
-Read and understand the [[SysmoSecurityConsiderations]] for correctly configuring sysmo.
-
 ##### Runtime dependencies
 Once built, the only runtime dependency is a Java-JRE >= 7.
 
