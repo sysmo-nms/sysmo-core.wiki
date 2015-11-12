@@ -7,4 +7,4 @@ The major version denote an compatibility (or incompatibility) for the Sysmo-Cor
 The major + minor version denote an compatibility (or incompatibility) between the Sysmo-Core server and the Sysmo-Operator UI. Ence, to interact with the server the client MUST have the same MAJOR AND MINOR version numbers.
 
 ## Patch version ##
-Patch numbers are used independently for Sysmo-Core and Sysmo-Operator. No matter if the number is not the same.
+Patch numbers are used independently for Sysmo-Core and Sysmo-Operator. No matter if the numbers are not the same.
