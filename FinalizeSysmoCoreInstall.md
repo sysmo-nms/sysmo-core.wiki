@@ -1,7 +1,7 @@
 Admin user password
 -------------------
 After install the "admin" password is "password". Edit the *users.xml* file to set a little stronger password for the default admin user.
-You will find the file in *$INSTALL_LOCATION/etc/* or if you have used one of our repositories in */etc/sysmo-nms/*.
+You will find the file in *$INSTALL_LOCATION/sysmo/etc/* or if you have used one of our repositories in */etc/sysmo-nms/*.
 
 Start the service
 -----------------
@@ -12,5 +12,5 @@ $ sudo systemctl start sysmo
 ```
 else 
 ```sh
-$ $INSTALL_LOCATION/bin/sysmo start
+$ $INSTALL_LOCATION/sysmo/bin/sysmo start
 ```
