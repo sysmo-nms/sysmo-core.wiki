@@ -6,7 +6,7 @@ This a community wiki dedicated to [Sysmo], an open source monitoring and networ
 Sysmo Core ressources
 ---------------------
 **Install and configure**
-* [[Build and install Sysmo core|InstallingSysmo]]
+* [[Build and install Sysmo core|BuildSysmoCore]]
 * [[Build and deploy Sysmo workers|DeployingSysmoWorkers]]
 
 **[[Developping custom Checks|DeveloppingWithSysmoNChecks]]**: learn what [NChecks] API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
