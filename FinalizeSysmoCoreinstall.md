@@ -10,3 +10,7 @@ If you have installed the server via one of our repository, run the following:
 $ sudo systemctl enable sysmo
 $ sudo systemctl start sysmo
 ```
+else 
+```sh
+$ $INSTALL_LOCATION/bin/sysmo start
+```
