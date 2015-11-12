@@ -1,5 +1,5 @@
-Installing Sysmo-core server
-============================
+Build Sysmo-core server
+=======================
 To interact with the server, you will also need to download or build the [Sysmo-operator UI](https://github.com/sysmo-nms/sysmo-operator).
 
 ### Dependencies
