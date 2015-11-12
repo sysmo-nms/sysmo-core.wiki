@@ -11,6 +11,8 @@ Sysmo Core ressources
 
 **[[Developping custom Checks|DeveloppingWithSysmoNChecks]]**: learn what [NChecks] API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
 
+## Versioning
+See [[how the versions scheme work|VersioningAndCompatibility]].
 
 ## Contributing
 See [[the list of future features|TodoList]].
