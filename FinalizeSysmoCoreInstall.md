@@ -5,7 +5,7 @@ You will find the file in *$INSTALL_LOCATION/sysmo/etc/* or if you have used one
 
 Set the Erlang private Cookie
 -----------------------------
-Edit the *vm.args* files to define the a strong cookie.
+Edit the *vm.args* files to define the a strong cookie. Again, the file is located in *INSTALL_LOCATION/sysmo/etc/*.
 
 Then, Start the service
 -----------------------
