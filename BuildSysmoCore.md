@@ -20,11 +20,11 @@ $ cd sysmo-core
 $ rake
 ...
 ```
-A new fresh release is created in the ./sysmo directory. You can use the executable to test it from here:
+A new fresh release is created in the ./rel/sysmo directory. You can use the executable to test it from here:
 ```sh
-$ ./sysmo/bin/sysmo usage
+$ ./rel/sysmo/bin/sysmo usage
 Usage: sysmo {start|start_boot <file>|foreground|stop|restart|reboot|ping|console|getpid|console_clean|console_boot <file>|attach|eval|remote_console|upgrade}
-$ ./sysmo/bin/sysmo console
+$ ./rel/sysmo/bin/sysmo console
 ```
 Type "q()." to quit the console.
 
@@ -37,14 +37,14 @@ Once built, the only runtime dependency is a Java-JRE >= 7.
 The portable ping executable must have root privileges if Sysmo-core is executed from a non root user.
 
 ```sh
-$ sudo chown root ./sysmo/utils/pping
-$ sudo chmod 4755 ./sysmo/utils/pping
+$ sudo chown root ./rel/sysmo/utils/pping
+$ sudo chmod 4755 ./rel/sysmo/utils/pping
 ```
 
 ##### Install #####
 There is no "install" target, so move the entire directory to your install location ("/opt" for example).
 ```sh
-$ sudo mv ./sysmo/ /opt/
+$ sudo mv ./rel/sysmo/ /opt/
 ```
 #### Before first start ####
 See [[FinalizeSysmoCoreInstall]]
