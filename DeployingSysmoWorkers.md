@@ -57,13 +57,13 @@ Edit /srv/sysmo-worker/sysmo-worker.properties and modify the "master_node" prop
 ```
 ...
 master_node=sysmo-erlang@192.168.0.1
-master_cookie=ERLANG-COOKIE
+master_cookie=ERLANG-COOKIE-STRING
 state_server=192.168.0.1
 state_server_port=9760
 ...
 ```
-* the ERLANG-COOKIE string must match the cookie of the sysmo-core *see $INSTALL_DIR/etc/vm.args*.
-* the *state_server_port* must match the one defined in *$INSTALL_DIR/etc/sysmo.properties*.
+* the ERLANG-COOKIE-STRING must match the cookie of the sysmo-core main server (*see $INSTALL_DIR/etc/vm.args*).
+* the *state_server_port* must match the one defined on sysmo-core in *$INSTALL_DIR/etc/sysmo.properties*.
 
 ### Launch
 To start a worker:
