@@ -51,19 +51,18 @@ $ sudo chmod 4755 /srv/sysmo-worker/utils/pping
 ```
 
 ### Configuration
-
-At least, a worker must know where the are the main sysmo-core server and state server.
+Workers must know where the are the main sysmo-core server and state server.
 
 Edit /srv/sysmo-worker/sysmo-worker.properties and modify the "master_node" property. Example if your sysmo-core server IP address is 192.168.0.1:
 ```
 ...
 master_node=sysmo-erlang@192.168.0.1
-master_cookie=sysmo-cookie
+master_cookie=ERLANG-COOKIE
 state_server=192.168.0.1
 state_server_port=9760
 ...
 ```
-* the cookie string must match the cookie of the sysmo-core *see $INSTALL_DIR/etc/sysmo.cookie*.
+* the ERLANG-COOKIE string must match the cookie of the sysmo-core *see $INSTALL_DIR/etc/vm.args*.
 * the *state_server_port* must match the one defined in *$INSTALL_DIR/etc/sysmo.properties*.
 
 ### Launch
