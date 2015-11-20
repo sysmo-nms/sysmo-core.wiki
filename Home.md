@@ -9,7 +9,7 @@ Sysmo Core ressources
 * [[Build and install Sysmo core|BuildSysmoCore]]
 * [[Build and deploy Sysmo workers|DeployingSysmoWorkers]]
 
-**[[Developping custom Checks|DeveloppingWithSysmoNChecks]]**: learn what [NChecks] API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
+**[[Developping custom Checks|DeveloppingNChecksWithRuby]]**: learn what [NChecks|SysmoNChecks] API is about, and follow our excellent tutorials for writing your own checks in Ruby or Java.
 
 ## Versioning
 See [[how the versions scheme work|VersioningAndCompatibility]].
@@ -25,4 +25,3 @@ See [[the list of future features|TodoList]].
 
 [Sysmo]: http://www.sysmo.io
 [Sysmo Operator UI]: http://www.sysmo.io/Products/
-[NChecks]: https://github.com/sysmo-nms/nchecks
