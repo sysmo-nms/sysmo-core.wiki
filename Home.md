@@ -6,19 +6,19 @@ This a community wiki dedicated to [Sysmo], an open source monitoring and networ
 Sysmo Core ressources
 ---------------------
 **Install and configure**
-* [[Build and install Sysmo core|BuildSysmoCore]]
-* [[Build and deploy Sysmo workers|DeployingSysmoWorkers]]
+* [[Build and install Sysmo core|Build Sysmo Core]]
+* [[Build and deploy Sysmo workers|Deploying Sysmo Workers]]
 
 **Contributing**
 * [[NChecks overview|SysmoNChecks]] 
-* [[Create NChecks module in Ruby|DeveloppingNChecksInRuby]]
-* [[Create NChecks module in Java|DeveloppingNChecksInJava]]
+* [[Create NChecks module in Ruby|Developping NChecks in Ruby]]
+* [[Create NChecks module in Java|Developping NChecks in Java]]
 
 ## Versioning
-See [[how the versions scheme work|VersioningAndCompatibility]].
+See [[how the versions scheme work|Versioning and compatibility]].
 
 ## Contributing
-See [[the list of future features|TodoList]].
+See [[the list of future features|Todo List]].
 
 1. Fork it
 2. Create your feature branch (`git checkout -b my-new-feature`)
