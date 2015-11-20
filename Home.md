@@ -10,7 +10,7 @@ Sysmo Core ressources
 * [[Build and deploy Sysmo workers|Deploying Sysmo Workers]]
 
 **Contributing**
-* [[NChecks overview|SysmoNChecks]] 
+* [[NChecks overview|Sysmo NChecks]] 
 * [[Create NChecks module in Ruby|Developping NChecks in Ruby]]
 * [[Create NChecks module in Java|Developping NChecks in Java]]
 
